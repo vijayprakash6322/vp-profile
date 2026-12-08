@@ -1,0 +1,2 @@
+Add your professional portrait in this folder and name it exactly: vijay-prakash.jpg
+The photo will appear on the right side of the Home hero and About section.
